@@ -1,0 +1,40 @@
+DejaVu/
+├── App.js
+├── app.json
+├── package.json
+├── assets/
+└── src/
+    ├── components/
+    │   ├── common/
+    │   │   ├── Button.js
+    │   │   └── Input.js
+    │   └── book/
+    │       └── BookCard.js
+    ├── screens/
+    │   ├── auth/
+    │   │   ├── LoginScreen.js
+    │   │   └── SignUpScreen.js
+    │   └── main/
+    │       ├── HomeScreen.js
+    │       ├── UploadScreen.js
+    │       ├── BookDetailScreen.js
+    │       ├── LibraryScreen.js
+    │       ├── CommunityScreen.js
+    │       ├── ProfileScreen.js
+    │       └── SearchScreen.js
+    ├── navigation/
+    │   ├── AppNavigator.js
+    │   ├── AuthNavigator.js
+    │   └── MainNavigator.js
+    ├── firebase/
+    │   ├── config.js
+    │   ├── auth.js
+    │   ├── firestore.js
+    │   └── storage.
+    ├── cloudynary/
+    |   ├── upload.js
+    ├── styles/
+    │   ├── colors.js
+    │   └── global.js
+    ├── utils/
+    └── hooks/

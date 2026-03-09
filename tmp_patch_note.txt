@@ -1,0 +1,6 @@
+Applying cover-fit scaling, container fallbacks, and CSS changes to PDFViewerScreen.js
+- Replace contain Math.min with cover Math.max
+- Use container.clientWidth || window.innerWidth and similar for height
+- Make #viewport overflow hidden and canvas width/height 100%
+
+Restart Metro after testing: expo start -c

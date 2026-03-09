@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "dejavu",
+    "slug": "dejavu",
+    "version": "1.0.0",
+    "orientation": "sensor",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/images/display-light.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dejavu.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.dejavu.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f7205845-1578-47f1-b4a4-888ff766b257"
+      }
+    },
+    "owner": "alaminiumar621",
+    "plugins": []
+  }
+}

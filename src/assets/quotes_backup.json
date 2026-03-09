@@ -1,0 +1,302 @@
+[
+    {
+        "id": "local-1",
+        "text": "An investment in knowledge pays the best interest.",
+        "author": "Benjamin Franklin",
+        "active": true
+    },
+    {
+        "id": "local-2",
+        "text": "The only way to do great work is to love what you do.",
+        "author": "Steve Jobs",
+        "active": true
+    },
+    {
+        "id": "local-3",
+        "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+        "author": "Winston Churchill",
+        "active": true
+    },
+    {
+        "id": "local-4",
+        "text": "Believe you can and you're halfway there.",
+        "author": "Theodore Roosevelt",
+        "active": true
+    },
+    {
+        "id": "local-5",
+        "text": "Your time is limited, so don't waste it living someone else's life.",
+        "author": "Steve Jobs",
+        "active": true
+    },
+    {
+        "id": "local-6",
+        "text": "It always seems impossible until it's done.",
+        "author": "Nelson Mandela",
+        "active": true
+    },
+    {
+        "id": "local-7",
+        "text": "Do what you can, with what you have, where you are.",
+        "author": "Theodore Roosevelt",
+        "active": true
+    },
+    {
+        "id": "local-8",
+        "text": "The harder you work for something, the greater you'll feel when you achieve it.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-9",
+        "text": "Don't watch the clock; do what it does. Keep going.",
+        "author": "Sam Levenson",
+        "active": true
+    },
+    {
+        "id": "local-10",
+        "text": "Dream big and dare to fail.",
+        "author": "Norman Vaughan",
+        "active": true
+    },
+    {
+        "id": "local-11",
+        "text": "Push yourself, because no one else is going to do it for you.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-12",
+        "text": "Great things never come from comfort zones.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-13",
+        "text": "Dream it. Wish it. Do it.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-14",
+        "text": "Success doesn't just find you. You have to go out and get it.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-15",
+        "text": "The key to success is to focus on goals, not obstacles.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-16",
+        "text": "Don't stop when you're tired. Stop when you're done.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-17",
+        "text": "Wake up with determination. Go to bed with satisfaction.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-18",
+        "text": "Little things make big days.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-19",
+        "text": "It's going to be hard, but hard does not mean impossible.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-20",
+        "text": "Don’t wait for opportunity. Create it.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-21",
+        "text": "Sometimes we're tested not to show our weaknesses, but to discover our strengths.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-22",
+        "text": "The secret of getting ahead is getting started.",
+        "author": "Mark Twain",
+        "active": true
+    },
+    {
+        "id": "local-23",
+        "text": "Everything you’ve ever wanted is on the other side of fear.",
+        "author": "George Addair",
+        "active": true
+    },
+    {
+        "id": "local-24",
+        "text": "Opportunities don't happen. You create them.",
+        "author": "Chris Grosser",
+        "active": true
+    },
+    {
+        "id": "local-25",
+        "text": "Success is not how high you have climbed, but how you make a positive difference to the world.",
+        "author": "Roy T. Bennett",
+        "active": true
+    },
+    {
+        "id": "local-26",
+        "text": "Act as if what you do makes a difference. It does.",
+        "author": "William James",
+        "active": true
+    },
+    {
+        "id": "local-27",
+        "text": "What you get by achieving your goals is not as important as what you become by achieving your goals.",
+        "author": "Zig Ziglar",
+        "active": true
+    },
+    {
+        "id": "local-28",
+        "text": "Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle.",
+        "author": "Christian D. Larson",
+        "active": true
+    },
+    {
+        "id": "local-29",
+        "text": "Don’t be pushed around by the fears in your mind. Be led by the dreams in your heart.",
+        "author": "Roy T. Bennett",
+        "active": true
+    },
+    {
+        "id": "local-30",
+        "text": "Hardships often prepare ordinary people for an extraordinary destiny.",
+        "author": "C.S. Lewis",
+        "active": true
+    },
+    {
+        "id": "local-31",
+        "text": "You are never too old to set another goal or to dream a new dream.",
+        "author": "C.S. Lewis",
+        "active": true
+    },
+    {
+        "id": "local-32",
+        "text": "Do something today that your future self will thank you for.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-33",
+        "text": "Failure will never overtake me if my determination to succeed is strong enough.",
+        "author": "Og Mandino",
+        "active": true
+    },
+    {
+        "id": "local-34",
+        "text": "Keep your face always toward the sunshine—and shadows will fall behind you.",
+        "author": "Walt Whitman",
+        "active": true
+    },
+    {
+        "id": "local-35",
+        "text": "Success usually comes to those who are too busy to be looking for it.",
+        "author": "Henry David Thoreau",
+        "active": true
+    },
+    {
+        "id": "local-36",
+        "text": "Motivation is what gets you started. Habit is what keeps you going.",
+        "author": "Jim Ryun",
+        "active": true
+    },
+    {
+        "id": "local-37",
+        "text": "If you can dream it, you can do it.",
+        "author": "Walt Disney",
+        "active": true
+    },
+    {
+        "id": "local-38",
+        "text": "Don't wait for the perfect moment. Take the moment and make it perfect.",
+        "author": "Zoey Sayward",
+        "active": true
+    },
+    {
+        "id": "local-39",
+        "text": "Push yourself because no one else is going to do it for you.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-40",
+        "text": "The future depends on what you do today.",
+        "author": "Mahatma Gandhi",
+        "active": true
+    },
+    {
+        "id": "local-41",
+        "text": "Don’t limit your challenges. Challenge your limits.",
+        "author": "Unknown",
+        "active": true
+    },
+    {
+        "id": "local-42",
+        "text": "You don’t have to be great to start, but you have to start to be great.",
+        "author": "Zig Ziglar",
+        "active": true
+    },
+    {
+        "id": "local-43",
+        "text": "Believe in the impossible.",
+        "author": "Audrey Hepburn",
+        "active": true
+    },
+    {
+        "id": "local-44",
+        "text": "Start where you are. Use what you have. Do what you can.",
+        "author": "Arthur Ashe",
+        "active": true
+    },
+    {
+        "id": "local-45",
+        "text": "Everything you can imagine is real.",
+        "author": "Pablo Picasso",
+        "active": true
+    },
+    {
+        "id": "local-46",
+        "text": "Do what is right, not what is easy nor what is popular.",
+        "author": "Roy T. Bennett",
+        "active": true
+    },
+    {
+        "id": "local-47",
+        "text": "Courage doesn’t always roar. Sometimes courage is the quiet voice at the end of the day saying, ‘I will try again tomorrow.’",
+        "author": "Mary Anne Radmacher",
+        "active": true
+    },
+    {
+        "id": "local-48",
+        "text": "You are braver than you believe, stronger than you seem, and smarter than you think.",
+        "author": "A.A. Milne",
+        "active": true
+    },
+    {
+        "id": "local-49",
+        "text": "The best way to predict the future is to create it.",
+        "author": "Peter Drucker",
+        "active": true
+    },
+    {
+        "id": "local-50",
+        "text": "Don’t count the days, make the days count.",
+        "author": "Muhammad Ali",
+        "active": true
+    }
+]
